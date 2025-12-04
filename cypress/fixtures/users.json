@@ -1,0 +1,16 @@
+{
+  "newUser": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "username": "johndoe{timestamp}",
+    "password": "Test1234!",
+    "confirmPassword": "Test1234!",
+    "email": "john.doe@test.com",
+    "addressStreet": "123 Main St",
+    "addressCity": "Test City",
+    "addressState": "CA",
+    "addressZipCode": "12345",
+    "phoneNumber": "555-123-4567",
+    "ssnNumber": "123-45-6789"
+  }
+}
