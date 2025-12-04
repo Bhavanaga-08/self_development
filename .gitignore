@@ -39,3 +39,7 @@ mochawesome-report/
 *.tmp
 .cache/
 
+# Documentation
+*.md
+
+
